@@ -52,7 +52,7 @@ src/main/java/cl/mipatita/
 
 | Rol | Nombre | Usuario GitHub |
 |---|---|---|
-| P1 · Backend | _completar_ | _completar_ |
-| P2 · Sesión y rutas protegidas | _completar_ | _completar_ |
-| P3 · CRUD y React-Bootstrap | _completar_ | _completar_ |
-| P4 · Tests, Git e informe | _completar_ | _completar_ |
+| P1 · Backend | Maximiliano Morales | maxi0902 |
+| P2 · Sesión y rutas protegidas | Rodrigo Valdivia | Rodrigo |
+| P3 · CRUD y React-Bootstrap | Constanza Sarmiento | truki |
+| P4 · Tests, Git e informe | Camila Cornejo | Rachelc-crypto |
