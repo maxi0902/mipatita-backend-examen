@@ -1,0 +1,18 @@
+# compilados (NO se suben ni van en el .zip)
+target/
+
+# base de datos local: cada uno tiene la suya y se crea sola al arrancar
+mipatita.db
+
+# editores e IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# otros
+HELP.md
+.DS_Store
+*.log
